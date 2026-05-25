@@ -1,0 +1,106 @@
+<html>
+    <head>
+    <title>Мой первый простой сайт</title>
+    <script src="script.js"></script>
+    <meta name="author" content="Должиков Максим Николаевич">
+    <meta name="keywords" content="css, ftp">
+    <meta name="description" content="Лабораторная работа №3">
+    <meta http-equiv="content-type" content="text/html">
+    <link rel=STYLESHEET type="text/css" href="/styles/style.css">
+    <style>
+        input[type="button"]{
+    width: 60px;
+    height: 30px;
+    
+}
+    </style>
+    </head>
+    <body>
+<div id="main">
+    <div id="header">
+        <h1><a href="index.html">Мой первый простой сайт</a>
+    </div>
+        <div id="content">
+            <div id="left">
+
+                <h2>Навигация</h2>
+                <ul>
+                <li><a href="index.html">Главная</a></li>
+                <li><a href="news.html">Новости</a></li>
+                <li><a href="secret.html">Секретная страница</a></li>
+                <li><a href="sum.html">Сумматор</a></li>
+                <li><a href="webcalc.html">Калькулятор</a></li>
+                <li><a href="contacts.html" target="w1" onclick="window.open('','w1','width=400, height=300');">Контакты</a></li> </ul>
+
+                <h2>Ссылки</h2>
+                <ul>
+                <li><a href=" http://yandex.ru" target=" blank">Яндекс</a></li>
+                <li><a href=" http://google.ru" target=" blank">Google</a></li>
+                </ul>
+
+                <h2>Вход</h2>
+                <form action="index.html" method="post"> Пользователь:
+                <div align="right"><input name="login" type="text"></div> Пароль:
+                <div align="right"><input name="pwd" type="password"></div>
+                <div align="right"><input name="ok" type="submit" value="Войти"></div>
+                </form>
+            </div>
+            
+        </div>
+        <div id="right">
+           <h2 align="center">Web-калькулятор</h2>
+            <form name="form1" align="center">
+                <table style="width: 100%; text-align:center; font-size:15px" align="center">
+                    <tr>
+                        <th colspan="2">Исходные данные</th>
+                        <th colspan="2">Результат</th>
+                    </tr>
+                    <tr>
+                        <td><input type="number" name="T1" style="width: 120px"></td>
+                        <td><input type="number" name="T2" style="width: 120px"></td>
+                        <td colspan="2"><input name="T3" readonly  style="width: 120px"></td>
+                    </tr>
+                    <tr>
+                        <td>Математика</td>
+                        <td>Алгебра</td>
+                        <td>Тригонометрия</td>
+                        <td>Результат</td>
+                    </tr>
+                    <tr>
+                        <td><input type="button" value="+" name="Bplus" onclick="plus()"></td>
+                        <td><input type="button" value="ABS" name="Bmodul" onclick="modul()"></td>
+                        <td><input type="button" value="SIN" name="Bsinus" onclick="sinus()"></td>
+                        <td><input type="button" value="ТОЧН." name="Btochnost" onclick="tochnost()"></td>
+                    </tr>
+                    <tr>
+                        <td><input type="button" value="-" name="Bminus" onclick="minus()"></td>
+                        <td><input type="button" value="SQRT" name="Bkoren" onclick="koren()"></td>
+                        <td><input type="button" value="COS" name="Bcosinus" onclick="cosinus()"></td>
+                        <td><input type="button" value="CEIL" name="Bokruglvverh" onclick="okruglvverh()"></td>
+                    </tr>
+                    <tr>
+                        <td><input type="button" value="*" name="Bproizv" onclick="proizv()"></td>
+                        <td><input type="button" value="EXP" name="Bexponent" onclick="exponent()"></td>
+                        <td><input type="button" value="TG" name="Btangens" onclick="tangens()"></td>
+                        <td><input type="button" value="FLOOR" name="Bokruglvniz" onclick="okruglvniz()"></td>
+                    </tr>
+                    <tr>
+                        <td><input type="button" value="/" name="dBelen" onclick="delen()"></td>
+                        <td><input type="button" value="LN" name="Blogarifm" onclick="logarifm()"></td>
+                        <td><input type="button" value="CTG" name="Bcotangens" onclick="cotangens()"></td>
+                        <td><input type="button" value="ROUND" name="Bokrugl" onclick="okrugl()"></td>
+                    </tr>
+                    <tr>
+                        <td><input type="button" value="X^Y" name="Bstepen" onclick="stepen()"></td>
+                        <td colspan="2"></td>
+                        <td><input type="button" value="CE" name="Bsteret" onclick="steret()"></td>
+                    </tr>
+                </table>
+            </form>
+        </div>
+        <div style="clear: both;"></div>
+        <div id="footer">Должиков Максим Николаевич©&copy</div>
+    </div>
+</div>
+    </body>
+</html>
